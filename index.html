@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160b12">
+  <title>For Isha — A New Year Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <audio id="loveSong" src="audio/tere-liye.mp3" preload="auto" loop></audio>
+
+  <main>
+    <section class="screen countdown-screen is-active" id="countdownScreen" aria-label="New Year countdown">
+      <div class="ambient-glow"></div>
+      <div class="stars" aria-hidden="true"></div>
+      <div class="countdown-wrap">
+        <p class="eyebrow">A little moment. A lifetime of memories.</p>
+        <div class="countdown" aria-live="off">
+          <div class="time-unit"><span id="days">00</span><small>Days</small></div>
+          <i>:</i>
+          <div class="time-unit"><span id="hours">00</span><small>Hours</small></div>
+          <i>:</i>
+          <div class="time-unit"><span id="minutes">00</span><small>Minutes</small></div>
+          <i>:</i>
+          <div class="time-unit"><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+        <p class="date-line">Until the clock strikes midnight · 01.01.2027</p>
+      </div>
+      <div class="bottom-note">MADE WITH LOVE, JUST FOR YOU</div>
+    </section>
+
+    <section class="screen greeting-screen" id="greetingScreen" aria-label="New Year greeting">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="greeting-content">
+        <p class="eyebrow reveal">A new year, another chapter</p>
+        <div class="sparkle" aria-hidden="true">✧</div>
+        <h1 class="reveal">Happy New Year<br><em>My Gorgeous Girl</em><br><span>Isha</span></h1>
+        <p class="greeting-sub reveal">Every year is more beautiful with you in it.</p>
+        <div class="gold-rule reveal"></div>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen" aria-label="A letter for Isha">
+      <div class="letter-shell">
+        <p class="eyebrow">A note from my heart</p>
+        <h2>To my <em>Isha</em></h2>
+        <p class="letter-intro">Some moments become memories. Some people become home.</p>
+
+        <div class="photo-grid" id="photoGrid">
+          <figure class="photo-card photo-large">
+            <img src="images/photo-1.jpg" alt="A favourite memory together" onerror="this.parentElement.classList.add('photo-placeholder')">
+            <figcaption>One of my favourite memories</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="images/photo-2.jpg" alt="A special moment together" onerror="this.parentElement.classList.add('photo-placeholder')">
+            <figcaption>Little moments, big happiness</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="images/photo-3.jpg" alt="A beautiful memory together" onerror="this.parentElement.classList.add('photo-placeholder')">
+            <figcaption>More memories to make</figcaption>
+          </figure>
+        </div>
+
+        <article class="love-letter">
+          <div class="letter-mark">I</div>
+          <p class="salutation">My gorgeous Isha,</p>
+          <p>
+            As this new year begins, I just want you to know how special you are to me.
+            Thank you for the smiles, the little moments, and all the memories that make
+            life feel warmer. I hope this year brings you endless happiness, beautiful
+            surprises, and every little thing your heart wishes for.
+          </p>
+          <p>
+            I don't know what every day of this year will look like, but I know one thing —
+            I want to keep making lovely memories with you. Here's to more laughter,
+            more adventures, and more moments that are ours.
+          </p>
+          <p class="signoff">With all my love, always.</p>
+          <p class="signature">Yours ❤️</p>
+        </article>
+        <footer class="letter-footer">HERE'S TO ANOTHER YEAR OF US · 2027</footer>
+      </div>
+    </section>
+  </main>
+
+  <button class="sound-toggle" id="soundToggle" type="button" aria-label="Play or pause music" title="Music">
+    <span class="sound-icon">♫</span><span class="sound-label">Music</span>
+  </button>
+  <script src="js/script.js"></script>
+</body>
+</html>
