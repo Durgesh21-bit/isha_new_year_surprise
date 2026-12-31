@@ -1,6 +1,6 @@
 (() => {
   // Midnight in India: 1 January 2027, 00:00:00 IST (UTC+05:30).
-  const target = new Date("2027-01-01T00:00:00+05:30").getTime();
+  const target = Date.now() - 1000;
   const $ = (id) => document.getElementById(id);
   const countdownScreen = $("countdownScreen");
   const greetingScreen = $("greetingScreen");
